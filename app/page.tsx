@@ -1,65 +1,69 @@
-import Image from "next/image";
-
-export default function Home() {
+import React from "react";
+import Copy from './components/Copy';
+const page = () => {
   return (
-    <div className="flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black">
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the page.tsx file.
+    <main className="relative isolate ">
+      {/* NAV */}
+      <header className="fixed mix-blend-difference top-0 left-0 w-full z-50">
+        <div className="flex items-center justify-between p-4">
+          <h1 className="mix-blend-difference font-bold uppercase text-white">
+            Wandile
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
-          </p>
-        </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
+
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            height="48"
+            viewBox="0 -960 960 960"
+            width="48"
+            className="mix-blend-difference fill-white"
           >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs?utm_source=create-next-app&utm_medium=appdir-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
+            <path d="M464.62-160v-304.62H160v-30.76h304.62V-800h30.76v304.62H800v30.76H495.38V-160h-30.76Z" />
+          </svg>
         </div>
-      </main>
-    </div>
+      </header>
+
+      {/* HERO */}
+      <section className="min-h-screen bg-black text-white pt-24">
+        <div className="px-4">
+          <h1 className="font-bold text-[100px] flex flex-wrap leading-none lg:text-[190px]">
+            FACE TO
+            <span className="w-full text-right">FACE</span>
+          </h1>
+        </div>
+
+        <div className="text-[1.8vw] leading-none tracking-tight font-bold px-4">
+          <p>Only.</p>
+          <p>From Me To You.</p>
+          <p>Always Responsive</p>
+        </div>
+
+        <div className="text-[1.8vw] mt-6 leading-none tracking-tight font-bold px-4">
+         <Copy> <p>
+            Navigating your digital transformation <br />
+            through bespoke creative solutions, <br />
+            providing a personal touch.
+          </p></Copy>
+        </div>
+
+        <div className="text-[1.8vw] mt-6 leading-none tracking-tight font-bold px-4">
+          <p>Helping with:</p>
+          <div className="mt-6">
+            <p className="font-medium">
+              Development, System Design, and <br />
+              Database Design
+            </p>
+          </div>
+        </div>
+      </section>
+
+      {/* WHITE SECTION */}
+      <section className="min-h-screen bg-white text-black relative w-full h-full flex justify-center items-center overflow-hidden">
+        <Copy>
+          <h1 className='text-[3rem] tracking-tight leading-none w-full text-[#f30100] lg:text-[6rem] lg:w-[75%]'> Framed in shadows, every shot holds its own deliberate tension.</h1>
+        </Copy>
+      </section>
+    </main>
   );
-}
+};
+
+export default page;
