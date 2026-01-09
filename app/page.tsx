@@ -73,7 +73,7 @@ const page = () => {
     className="absolute bottom-0 left-0 w-32 h-32 lg:w-48 lg:h-48 object-cover pointer-events-none select-none"
   />
 </section>
-
+ 
     </main>
   );
 };
