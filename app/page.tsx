@@ -56,12 +56,24 @@ const page = () => {
         </div>
       </section>
 
-      {/* WHITE SECTION */}
-      <section className="min-h-screen bg-white text-black relative w-full h-full flex justify-center items-center overflow-hidden">
-        <Copy>
-          <h1 className='text-[3rem] tracking-tight leading-none w-full text-[#f30100] lg:text-[6rem] lg:w-[75%]'> Framed in shadows, every shot holds its own deliberate tension.</h1>
-        </Copy>
-      </section>
+{/* WHITE SECTION */}
+<section className="min-h-screen bg-white text-black relative w-full flex justify-center items-center overflow-hidden">
+  <Copy>
+    <h1 className='text-[3rem] uppercase tracking-tight leading-none w-full text-[#f30100] lg:text-[6rem] lg:w-[75%] text-center'>
+      bringing together <span className='underline'> strategy</span>
+      , <span>creativity</span>  and <span>Technology</span> to craft digital solutions and products 
+      that thrive across all plartforms internationally.
+    </h1>
+  </Copy>
+
+  {/* Decorative square image */}
+  <img
+    src="/img.jpg"   // replace with your image path
+    alt="Decorative square"
+    className="absolute bottom-0 left-0 w-32 h-32 lg:w-48 lg:h-48 object-cover pointer-events-none select-none"
+  />
+</section>
+
     </main>
   );
 };
